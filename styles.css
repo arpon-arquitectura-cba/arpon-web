@@ -13,9 +13,9 @@
   --mute: #9a9a93;        /* gris textos secundarios */
   --mute-dk: rgba(255,255,255,.55);
 
-  --font-display: 'Oswald', sans-serif;   /* unificado: todo Oswald (eco Steelfish) */
-  --font-cond: 'Oswald', sans-serif;
-  --font-body: 'Oswald', sans-serif;
+  --font-display: 'Outfit', sans-serif;
+  --font-cond: 'Outfit', sans-serif;
+  --font-body: 'Outfit', sans-serif;
 
   --pad: clamp(20px, 4vw, 64px);
   --ease: cubic-bezier(.16,1,.3,1);
@@ -28,7 +28,7 @@ body {
   font-family: var(--font-body); font-weight: 300; line-height: 1.6;
   overflow-x: hidden;
 }
-/* títulos display en Oswald con peso fuerte para mantener impacto */
+/* títulos display con peso fuerte para mantener impacto */
 .display, .hero__name, .hero__idx, .manifesto__lead, .section-head h2,
 .sel-item__num, .sel-item__name, .project__num, .project__name, .tile__name,
 .estudio__lead, .estudio__num .big, .contacto__lead, .marquee__track span,
@@ -493,7 +493,7 @@ body.page-solid .pill { background: var(--ink); color: #fff; border-color: var(-
 
 /* ============================================================
    STORY — vista editorial de proyecto (imagen ↔ descripción)
-   tipografía Oswald, blanco/negro, hairlines
+   tipografía Outfit, crema/negro, hairlines
    ============================================================ */
 .proj-overlay .st-meta { display: grid; grid-template-columns: repeat(4, 1fr); border-bottom: 1px solid var(--line); }
 .proj-overlay .st-meta__item { padding: clamp(24px,3.4vh,40px) var(--pad); border-right: 1px solid var(--line); display: flex; flex-direction: column; gap: 9px; }
@@ -1063,33 +1063,33 @@ body.page-solid .pill { background: var(--ink); color: #fff; border-color: var(-
 }
 
 /* ============================================================
-   LETRA OUTFIT (la del Manual 2027) — se prueba con <html class="letra-outfit">
+   LETRA OUTFIT (la del Manual 2027), elegida el 9/12/2026
    Títulos en frase normal, peso medio, apretados.
    ============================================================ */
-html.letra-outfit {
+:root {
   --font-display: 'Outfit', sans-serif;
   --font-cond: 'Outfit', sans-serif;
   --font-body: 'Outfit', sans-serif;
 }
-html.letra-outfit :is(.display, .hero__name, .manifesto__lead, .tile__name, .page-hero h1, .section-head h2,
+:is(.display, .hero__name, .manifesto__lead, .tile__name, .page-hero h1, .section-head h2,
   .obras-hero__title, .sel-item__name, .proj-hero__name, .proj-next__name, .st-meta .v, .st-intro__h,
   .st-wipe__cap h3, .st-row__h, .st-eje__title, .project__name, .estudio__lead, .estudio__portrait .name,
   .contacto__lead, .cf-success__title, .title-ghost, .estudio__num .big, .marquee--social .marquee__track a) {
   text-transform: none; font-weight: 500; letter-spacing: -.025em; line-height: 1.04;
 }
-html.letra-outfit .hero__name { font-size: clamp(34px, 5vw, 76px); }
-html.letra-outfit .manifesto__lead { font-size: clamp(30px, 4.4vw, 72px); max-width: 20ch; }
-html.letra-outfit .section-head h2 { font-size: clamp(28px, 3.4vw, 52px); }
-html.letra-outfit .tile__name { font-size: 21px; }
-html.letra-outfit .estudio__lead { font-size: clamp(24px, 3vw, 46px); max-width: 22ch; }
-html.letra-outfit .estudio__num .big { font-size: clamp(34px, 3.8vw, 54px); }
-html.letra-outfit .contacto__lead { font-size: clamp(36px, 7vw, 120px); }
-html.letra-outfit .contacto__layout--cover { --lead-size: clamp(36px, 7vw, 120px); }
-@media (min-width: 861px) { html.letra-outfit .contacto__lead--over { font-size: min(var(--lead-size), 6.2vw); } }
-html.letra-outfit .proj-next__name { font-size: clamp(40px, 8vw, 124px); }
-html.letra-outfit .proj-overlay .st-intro__h { font-size: clamp(28px, 3.1vw, 48px); }
-html.letra-outfit .proj-overlay .st-row__h { font-size: clamp(24px, 2.4vw, 36px); }
-html.letra-outfit .proj-overlay .st-meta .v { font-size: clamp(16px, 1.3vw, 20px); letter-spacing: -.01em; }
-html.letra-outfit .marquee--social .marquee__track a { font-size: clamp(28px, 4.2vw, 64px); }
-html.letra-outfit :is(.contacto__col a, .contacto__col p, .contacto__intro, .footer__social-txt,
+.hero__name { font-size: clamp(34px, 5vw, 76px); }
+.manifesto__lead { font-size: clamp(30px, 4.4vw, 72px); max-width: 20ch; }
+.section-head h2 { font-size: clamp(28px, 3.4vw, 52px); }
+.tile__name { font-size: 21px; }
+.estudio__lead { font-size: clamp(24px, 3vw, 46px); max-width: 22ch; }
+.estudio__num .big { font-size: clamp(34px, 3.8vw, 54px); }
+.contacto__lead { font-size: clamp(36px, 7vw, 120px); }
+.contacto__layout--cover { --lead-size: clamp(36px, 7vw, 120px); }
+@media (min-width: 861px) { .contacto__lead--over { font-size: min(var(--lead-size), 6.2vw); } }
+.proj-next__name { font-size: clamp(40px, 8vw, 124px); }
+.proj-overlay .st-intro__h { font-size: clamp(28px, 3.1vw, 48px); }
+.proj-overlay .st-row__h { font-size: clamp(24px, 2.4vw, 36px); }
+.proj-overlay .st-meta .v { font-size: clamp(16px, 1.3vw, 20px); letter-spacing: -.01em; }
+.marquee--social .marquee__track a { font-size: clamp(28px, 4.2vw, 64px); }
+:is(.contacto__col a, .contacto__col p, .contacto__intro, .footer__social-txt,
   .contacto__form input, .contacto__form textarea) { letter-spacing: 0; }
