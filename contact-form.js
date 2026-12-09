@@ -24,6 +24,8 @@
       ubicacion: (fd.get('ubicacion') || '').toString().trim(),
       superficie: (fd.get('superficie') || '').toString().trim(),
       tipo: (fd.get('tipo') || '').toString(),
+      mensaje: (fd.get('mensaje') || '').toString().trim(),
+      trampa: (fd.get('_honey') || '').toString(),
     };
   }
 
@@ -48,7 +50,8 @@
       (data.telefono ? 'Tel: ' + data.telefono + '\n' : '') +
       'Ciudad: ' + data.ubicacion + '\n' +
       (data.superficie ? 'Superficie: ' + data.superficie + '\n' : '') +
-      'Tipo: ' + data.tipo
+      'Tipo: ' + data.tipo +
+      (data.mensaje ? '\n' + data.mensaje : '')
     );
   }
 
@@ -61,7 +64,14 @@
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
     const data = getData();
-    if (!validate(data)) return;
+    if (data.trampa) return; // lo llenó un robot
+    if (!validate(data)) {
+      note.textContent = 'Revisá los campos marcados en rojo.';
+      note.classList.add('is-error');
+      return;
+    }
+    note.classList.remove('is-error');
+    note.textContent = 'Te respondemos dentro de las 48 hs hábiles.';
 
     submitBtn.disabled = true;
     submitBtn.querySelector('span').textContent = 'Enviando…';
@@ -78,6 +88,7 @@
           'Ciudad': data.ubicacion,
           'Superficie': data.superficie || '—',
           'Tipo de proyecto': data.tipo,
+          'Mensaje': data.mensaje || '—',
         }),
       });
       if (!res.ok) throw new Error('bad status');

@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles.css?v=11" />
+<link rel="stylesheet" href="styles.css?v=12" />
 <link rel="icon" href="favicon.ico" sizes="any" />
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
 <link rel="apple-touch-icon" href="apple-touch-icon.png" />
@@ -86,36 +86,27 @@
 
 <!-- ============ ESTUDIO ============ -->
 <section class="estudio" id="estudio">
-  <div class="estudio__inner estudio__inner--split">
-    <div class="estudio__main">
-      <h2 class="estudio__lead reveal">Un estudio, <em>una mirada.</em> Cada proyecto, adaptado a tus necesidades.</h2>
-      <div class="estudio__grid">
-        <div class="estudio__col reveal">
-          <h3>El estudio</h3>
-          <p>ARPON arquitectura está liderado por Juan Ignacio Pons, arquitecto. Un trato directo y personal con cada cliente, de principio a fin del proyecto.</p>
-        </div>
-        <div class="estudio__col reveal reveal-d1">
-          <h3>Qué hacemos</h3>
-          <p>Proyecto y dirección de obra residencial —nuestro foco—, además de experiencia en proyectos industriales y comerciales.</p>
-        </div>
-        <div class="estudio__col reveal reveal-d2">
-          <h3>Cómo trabajamos</h3>
-          <p>Acompañamos todo el proceso, desde el anteproyecto hasta la entrega. Los legajos municipales se gestionan con equipos especializados.</p>
-        </div>
+  <div class="estudio__inner estudio2">
+    <h2 class="estudio__lead reveal">Proyectamos y dirigimos casas en Córdoba. <em>Un arquitecto a cargo, de principio a fin.</em></h2>
+    <div class="estudio2__list">
+      <div class="estudio__col reveal">
+        <h3>El estudio</h3>
+        <p>ARPON arquitectura está liderado por Juan Ignacio Pons, arquitecto. Un trato directo y personal con cada cliente, de principio a fin del proyecto.</p>
       </div>
-      <div class="estudio__nums">
-        <div class="estudio__num reveal"><div class="big">+10</div><div class="lbl">Años de experiencia</div></div>
-        <div class="estudio__num reveal reveal-d1"><div class="big">CBA</div><div class="lbl">Córdoba, Argentina</div></div>
-        <div class="estudio__num reveal reveal-d2"><div class="big">100%</div><div class="lbl">Dirección propia</div></div>
+      <div class="estudio__col reveal reveal-d1">
+        <h3>Qué hacemos</h3>
+        <p>Proyecto y dirección de obra residencial —nuestro foco—, además de experiencia en proyectos industriales y comerciales.</p>
+      </div>
+      <div class="estudio__col reveal reveal-d2">
+        <h3>Cómo trabajamos</h3>
+        <p>Acompañamos todo el proceso, desde el anteproyecto hasta la entrega. Los legajos municipales se gestionan con equipos especializados.</p>
       </div>
     </div>
-    <figure class="estudio__portrait reveal">
-      <div class="estudio__portrait-img">
-        <img src="assets/team/juanchi.jpeg" alt="Juan Ignacio Pons — Arquitecto" loading="lazy" />
-      </div>
+    <figure class="estudio2__firma reveal">
+      <img src="assets/team/juanchi.jpeg" alt="Juan Ignacio Pons, arquitecto" loading="lazy" />
       <figcaption>
         <span class="name">Juan Ignacio Pons</span>
-        <span class="role">Arquitecto · Project Leader</span>
+        <span class="role">Arquitecto, a cargo del estudio</span>
       </figcaption>
     </figure>
   </div>
@@ -185,6 +176,13 @@
           <label class="cf-chip"><input type="radio" name="tipo" value="Otro" /><span>Otro</span></label>
         </div>
       </div>
+      <div class="cf-row">
+        <label class="cf-field">
+          <span class="cf-label">Contanos tu idea (opcional)</span>
+          <textarea name="mensaje" rows="3" placeholder="Qué querés construir, si ya tenés terreno, plazos…"></textarea>
+        </label>
+      </div>
+      <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" class="cf-honey" />
       <div class="cf-actions">
         <button type="submit" class="cf-submit" id="cfSubmit"><span>Enviar consulta</span></button>
         <p class="cf-note" id="cfNote">Te respondemos dentro de las 48&nbsp;hs hábiles.</p>
@@ -200,15 +198,13 @@
 
 <!-- ============ FOOTER + marquesina ============ -->
 <footer class="footer">
-  <div class="marquee marquee--social">
-    <div class="marquee__track">
-      <a href="https://instagram.com/arpon_arquitectura" target="_blank" rel="noopener"><svg class="mq-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="2.5" width="19" height="19" rx="5"></rect><circle cx="12" cy="12" r="4.2"></circle><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"></circle></svg>Instagram</a><span class="dot"></span>
-      <a href="https://www.youtube.com/@ArponArquitectura" target="_blank" rel="noopener"><svg class="mq-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5.5" width="20" height="13" rx="3.4"></rect><path d="M10.2 9.3l5 2.7-5 2.7z" fill="currentColor" stroke="none"></path></svg>YouTube</a><span class="dot"></span>
-      <a href="https://instagram.com/arpon_arquitectura" target="_blank" rel="noopener"><svg class="mq-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="2.5" width="19" height="19" rx="5"></rect><circle cx="12" cy="12" r="4.2"></circle><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"></circle></svg>Instagram</a><span class="dot"></span>
-      <a href="https://www.youtube.com/@ArponArquitectura" target="_blank" rel="noopener"><svg class="mq-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5.5" width="20" height="13" rx="3.4"></rect><path d="M10.2 9.3l5 2.7-5 2.7z" fill="currentColor" stroke="none"></path></svg>YouTube</a><span class="dot"></span>
-      <a href="https://instagram.com/arpon_arquitectura" target="_blank" rel="noopener"><svg class="mq-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="2.5" width="19" height="19" rx="5"></rect><circle cx="12" cy="12" r="4.2"></circle><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"></circle></svg>Instagram</a><span class="dot"></span>
-      <a href="https://www.youtube.com/@ArponArquitectura" target="_blank" rel="noopener"><svg class="mq-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5.5" width="20" height="13" rx="3.4"></rect><path d="M10.2 9.3l5 2.7-5 2.7z" fill="currentColor" stroke="none"></path></svg>YouTube</a><span class="dot"></span>
-    </div>
+  <div class="redes">
+    <p class="redes__titulo">Redes</p>
+    <ul class="redes__lista">
+      <li><a href="https://instagram.com/arpon_arquitectura" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg><span class="redes__nombre">Instagram</span><span class="redes__cuenta">@arpon_arquitectura</span><svg class="redes__flecha" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li>
+      <li><a href="https://www.pinterest.com/arpon_arquitectura/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M9.2 20.4 11.6 9.8"/><path d="M10.9 13.2c.5 1 1.5 1.5 2.6 1.5 2 0 3.3-1.8 3.3-4 0-2.2-1.8-3.9-4.4-3.9-2.9 0-4.7 2-4.7 4.2 0 1 .4 1.9 1.1 2.4"/></svg><span class="redes__nombre">Pinterest</span><span class="redes__cuenta">arpon_arquitectura</span><svg class="redes__flecha" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li>
+      <li><a href="https://www.youtube.com/@ArponArquitectura" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="m10 9.5 4.5 2.5-4.5 2.5z"/></svg><span class="redes__nombre">YouTube</span><span class="redes__cuenta">@ArponArquitectura</span><svg class="redes__flecha" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></a></li>
+    </ul>
   </div>
   <div class="footer__bottom">
     <img src="assets/logo/arpon-2027-blanco.svg" alt="ARPON arquitectura" />
@@ -234,11 +230,11 @@
   <div class="proj-overlay__inner" id="projBody"></div>
 </div>
 
-<script src="projects.js?v=11"></script>
-<script src="core.js?v=11"></script>
-<script src="project-overlay.js?v=11"></script>
-<script src="index.js?v=11"></script>
-<script src="contact-form.js?v=11"></script>
+<script src="projects.js?v=12"></script>
+<script src="core.js?v=12"></script>
+<script src="project-overlay.js?v=12"></script>
+<script src="index.js?v=12"></script>
+<script src="contact-form.js?v=12"></script>
 <script src="https://app.arponarquitectura.com.ar/medidor.js" defer></script>
 </body>
 </html>

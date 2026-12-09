@@ -1093,3 +1093,61 @@ body.page-solid .pill { background: var(--ink); color: #fff; border-color: var(-
 .marquee--social .marquee__track a { font-size: clamp(28px, 4.2vw, 64px); }
 :is(.contacto__col a, .contacto__col p, .contacto__intro, .footer__social-txt,
   .contacto__form input, .contacto__form textarea) { letter-spacing: 0; }
+
+
+/* ============================================================
+   REDISEÑO (9/12/2026): estudio, Inicia tu proyecto y redes
+   ============================================================ */
+/* --- Estudio: el texto manda; el retrato pasa a firma --- */
+.estudio { padding: clamp(72px,12vh,140px) var(--pad); }
+.estudio2 { display: grid; grid-template-columns: minmax(0,1.05fr) minmax(0,1fr); gap: clamp(40px,5vh,64px) clamp(40px,6vw,110px); align-items: start; }
+.estudio2 .estudio__lead { font-size: clamp(30px,3.6vw,56px); max-width: 17ch; }
+.estudio2__list { grid-column: 2; grid-row: 1 / span 2; }
+.estudio2__list .estudio__col { display: grid; grid-template-columns: 148px minmax(0,1fr); gap: 24px; padding: 24px 0; border-top: 1px solid var(--line-dk); }
+.estudio2__list .estudio__col:last-child { border-bottom: 1px solid var(--line-dk); }
+.estudio2__list .estudio__col h3 { margin: 0; font-size: 16px; }
+.estudio2__list .estudio__col p { font-size: 16px; line-height: 1.6; color: rgba(255,255,255,.74); max-width: 46ch; }
+.estudio2__firma { margin: 0; display: flex; align-items: center; gap: 16px; align-self: end; }
+.estudio2__firma img { width: 84px; height: 84px; object-fit: cover; filter: grayscale(1); }
+.estudio2__firma figcaption { display: flex; flex-direction: column; gap: 4px; }
+.estudio2__firma .name { font-size: 16px; font-weight: 500; }
+.estudio2__firma .role { font-size: var(--t-label); color: var(--mute-dk); }
+@media (max-width: 860px) {
+  .estudio2 { grid-template-columns: minmax(0,1fr); }
+  .estudio2__list { grid-column: auto; grid-row: auto; }
+  .estudio2__list .estudio__col { grid-template-columns: minmax(0,1fr); gap: 8px; padding: 20px 0; }
+}
+
+/* --- Inicia tu proyecto: título entero arriba, foto como panel, formulario al lado --- */
+.contacto { padding: clamp(72px,12vh,140px) var(--pad) clamp(56px,9vh,110px); }
+.contacto__layout--cover { display: grid; grid-template-columns: minmax(260px,.72fr) minmax(0,1.6fr); gap: clamp(28px,4vh,48px) clamp(32px,5vw,90px); margin-top: 0; align-items: stretch; }
+.contacto__layout--cover .contacto__lead--over { position: static; grid-column: 1 / -1; color: var(--ink); text-shadow: none; white-space: normal; pointer-events: auto; font-size: clamp(38px,6vw,96px); margin: 0; }
+.contacto__layout--cover .contacto__lead--over em { color: var(--mute); }
+.contacto__layout--cover .contacto__info { margin: 0; padding: clamp(22px,2.2vw,34px); justify-content: flex-end; gap: 20px; min-height: clamp(420px,58vh,620px); }
+.contacto__layout--cover .contacto__info-bg img { filter: grayscale(1); }
+.contacto__layout--cover .contacto__info-bg::after { background: linear-gradient(180deg, rgba(20,20,20,.2) 0%, rgba(20,20,20,.55) 38%, rgba(20,20,20,.9) 100%); }
+.contacto__layout--cover .contacto__intro { font-size: 17px; line-height: 1.5; font-weight: 400; }
+.contacto__layout--cover .contacto__col a, .contacto__layout--cover .contacto__col p { font-size: 17px; }
+.contacto__layout--cover .contacto__col .k { margin-bottom: 4px; color: rgba(255,255,255,.62); }
+.contacto__layout--cover .contacto__form { margin-top: 0; padding: 0; border-top: none; gap: clamp(22px,3vh,34px); }
+.contacto__form textarea { min-height: 84px; }
+.cf-honey { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.cf-note.is-error { color: #b2442f; }
+@media (max-width: 860px) {
+  .contacto__layout--cover { grid-template-columns: minmax(0,1fr); }
+  .contacto__layout--cover .contacto__info { order: 3; min-height: 0; margin: 0; padding: 24px 20px; justify-content: flex-start; }
+}
+
+/* --- Redes: una lista quieta, con la cuenta a la vista --- */
+.redes { padding: 0 var(--pad) clamp(28px,5vh,56px); }
+.redes__titulo { font-size: var(--t-label); color: var(--mute-dk); margin: 0 0 12px; }
+.redes__lista { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line-dk); }
+.redes__lista a { display: grid; grid-template-columns: 26px minmax(0,1fr) auto 22px; align-items: center; gap: 16px; padding: clamp(16px,2.4vh,24px) 0; border-bottom: 1px solid var(--line-dk); color: #fff; transition: padding-left .4s var(--ease); }
+.redes__lista a:hover, .redes__lista a:focus-visible { padding-left: 10px; }
+.redes__lista svg { width: 24px; height: 24px; }
+.redes__nombre { font-size: clamp(22px,2.4vw,34px); font-weight: 500; letter-spacing: -.02em; line-height: 1.1; }
+.redes__cuenta { font-size: var(--t-label); color: var(--mute-dk); }
+.redes__flecha { color: var(--mute-dk); transition: color .3s, transform .4s var(--ease); }
+.redes__lista a:hover .redes__flecha { color: #fff; transform: translate(2px,-2px); }
+@media (max-width: 560px) { .redes__lista a { grid-template-columns: 24px minmax(0,1fr) 20px; } .redes__cuenta { display: none; } }
+.footer { padding-top: clamp(48px,8vh,96px); }
