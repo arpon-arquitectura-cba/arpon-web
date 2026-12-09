@@ -1,0 +1,40 @@
+PARQUE INDUSTRIAL LA PLAYOSA
+============================
+
+NOMBRE: Parque Industrial / La Playosa
+ESTADO: Render · En proyecto
+AÑO: —
+UBICACIÓN: La Playosa, Córdoba, AR
+TIPO: Industrial · Comercial
+ROL: Proyecto
+
+DESCRIPCIÓN CORTA:
+Un conjunto de naves industriales y locales comerciales en un punto
+estratégico del país, pensado como centro de distribución y crecimiento.
+
+INTRO:
+Un punto estratégico para *crecer*.
+
+Parque Industrial La Playosa es un conjunto de galpones con naves
+industriales de 500 a 1500 m² y locales comerciales desde 500 m² con
+oficinas, organizado sobre una trama clara de calles internas y accesos
+controlados.
+
+Su ubicación, en un punto estratégico del país, lo posiciona como centro
+de distribución y logística: conectividad directa a rutas, escala flexible
+y una imagen unificada para las empresas que lo habiten.
+
+Volúmenes blancos, precisos y repetibles definen una identidad serena e
+industrial, donde el verde y las arboledas ordenan el paisaje del conjunto.
+
+EJES:
+01 — Escala *flexible*: Naves industriales de 500 a 1500 m² y locales
+comerciales con oficinas desde 500 m², adaptables al crecimiento de cada
+empresa.
+02 — Ubicación *estratégica*: Conectividad directa a las rutas principales
+del país: una plataforma pensada para la distribución y la logística.
+03 — Identidad *de conjunto*: Volúmenes blancos y precisos, accesos
+controlados y paisajismo que unifican la imagen del parque.
+
+IMÁGENES: 8 renders (01 aérea acceso · 02 aérea amplia · 03 aérea opuesta ·
+04 calle interna · 05 cenital · 06-07 rotonda y naves · 08 acceso barrera)

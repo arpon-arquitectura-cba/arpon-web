@@ -1,0 +1,64 @@
+============================================================
+ARPON — FICHA DE PROYECTO
+Carpeta: assets/projects/casa-vinter
+============================================================
+Editá el texto después de los dos puntos. No cambies los
+nombres de los campos. Notas de formato:
+  *palabra*  = palabra destacada (en gris, cursiva)
+  /          = salto de línea dentro de un título
+
+NOMBRE: Casa Vinter
+ETIQUETA: Render · En proyecto
+AÑO: —
+LUGAR: Córdoba, AR
+TIPO: Residencial
+ROL: Anteproyecto
+FOTOGRAFÍA: —
+CANTIDAD DE IMÁGENES: 7
+
+DESCRIPCIÓN (tarjeta en el home):
+Calidez y refugio. Una planta compacta y eficiente, pensada para el confort en todas las estaciones.
+
+------------------------------------------------------------
+PÁGINA DEL PROYECTO
+------------------------------------------------------------
+
+TÍTULO: Calidez compacta, / refugio en cada *estación*.
+
+INTRO PÁRRAFO 1:
+Casa Vinter se piensa desde la eficiencia: una planta compacta que reduce recorridos y concentra los servicios, liberando los ambientes principales hacia la mejor orientación.
+
+INTRO PÁRRAFO 2:
+La materialidad busca abrigo —maderas cálidas, muros macizos y aberturas medidas que controlan el sol del verano y capturan el del invierno. La casa se adapta al clima antes que pelearlo.
+
+INTRO PÁRRAFO 3:
+El resultado es un volumen sereno y doméstico, donde cada metro está al servicio del confort y la vida cotidiana.
+
+--- EJES (los 3 puntos clave del proyecto) ---
+
+EJE 01 — TÍTULO: Planta / *compacta*
+EJE 01 — TEXTO: Una organización eficiente que concentra servicios y libera los ambientes hacia la mejor orientación.
+
+EJE 02 — TÍTULO: Confort / *térmico*
+EJE 02 — TEXTO: Aberturas medidas y masa térmica para acompañar el clima en todas las estaciones, sin desperdicio energético.
+
+EJE 03 — TÍTULO: Refugio / *doméstico*
+EJE 03 — TEXTO: Materialidad cálida y escala humana: una casa pensada para habitarse todos los días del año.
+
+--- BLOQUES DE GALERÍA (en orden) ---
+
+BLOQUE 1: imagen completa — 02.jpg
+
+BLOQUE 2: imagen 04.jpg a la izquierda, con texto:
+  ETIQUETA: (Concepto)
+  TÍTULO: Una planta / que se *recoge*
+  TEXTO: El programa se ordena en un volumen compacto que minimiza superficies expuestas y gana eficiencia térmica. Menos perímetro, más abrigo: la forma trabaja a favor del confort.
+
+BLOQUE 3: imagen completa — 05.jpg
+
+BLOQUE 4: imagen 06.jpg a la derecha, con texto:
+  ETIQUETA: (Materialidad)
+  TÍTULO: Madera, sombra / y *abrigo*
+  TEXTO: Las superficies cálidas y los aleros profundos definen el carácter de la casa. La luz entra controlada y la madera aporta la temperatura emocional del refugio.
+
+BLOQUE 5: dos imágenes juntas — 03.jpg + 07.jpg

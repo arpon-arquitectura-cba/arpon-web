@@ -1,0 +1,66 @@
+============================================================
+ARPON — FICHA DE PROYECTO
+Carpeta: assets/projects/casa-yuan
+============================================================
+Editá el texto después de los dos puntos. No cambies los
+nombres de los campos. Notas de formato:
+  *palabra*  = palabra destacada (en gris, cursiva)
+  /          = salto de línea dentro de un título
+
+NOMBRE: Casa Yuan
+ETIQUETA: Render · En proyecto
+AÑO: —
+LUGAR: Córdoba, AR
+TIPO: Residencial
+ROL: Anteproyecto
+FOTOGRAFÍA: —
+CANTIDAD DE IMÁGENES: 5
+
+DESCRIPCIÓN (tarjeta en el home):
+Geometría serena y proporción. Patios interiores que llevan el aire y la luz al corazón de la casa.
+
+------------------------------------------------------------
+PÁGINA DEL PROYECTO
+------------------------------------------------------------
+
+TÍTULO: Geometría serena / y *proporción*.
+
+INTRO PÁRRAFO 1:
+Casa Yuan parte de una geometría clara: volúmenes netos de hormigón y proporciones equilibradas que transmiten calma desde la primera mirada.
+
+INTRO PÁRRAFO 2:
+Los patios interiores son el corazón del proyecto —llevan el aire y la luz natural al centro de la casa, articulan los ambientes y enmarcan las sierras a la distancia.
+
+INTRO PÁRRAFO 3:
+Una arquitectura sin ruido, donde el orden, la penumbra y la luz cálida hacen el trabajo.
+
+--- EJES (los 3 puntos clave del proyecto) ---
+
+EJE 01 — TÍTULO: Volúmenes / *netos*
+EJE 01 — TEXTO: Geometría clara y proporción equilibrada: una composición serena que no necesita gestos para destacar.
+
+EJE 02 — TÍTULO: Patios de / *luz*
+EJE 02 — TEXTO: Vacíos interiores con vegetación y piedra que llevan el aire y la luz natural al corazón de la casa.
+
+EJE 03 — TÍTULO: Orden y / *calma*
+EJE 03 — TEXTO: Una arquitectura silenciosa, de penumbra y luz cálida, pensada para el bienestar cotidiano.
+
+--- BLOQUES DE GALERÍA (en orden) ---
+
+BLOQUE 1: imagen completa — 02.jpg
+
+BLOQUE 2: imagen 03.jpg a la izquierda, con texto:
+  ETIQUETA: (Concepto)
+  TÍTULO: El patio / como *centro*
+  TEXTO: El vacío interior organiza la planta y reparte luz y ventilación. Todo gira en torno a ese corazón abierto que conecta los ambientes con el cielo y enmarca el monte.
+
+BLOQUE 3: video — video-1.mp4
+
+BLOQUE 4: imagen completa — 04.jpg
+
+BLOQUE 5: imagen 05.jpg a la derecha, con texto:
+  ETIQUETA: (Interior)
+  TÍTULO: Penumbra / y *horizonte*
+  TEXTO: Al caer la tarde los ambientes fluyen hacia el paisaje: grandes paños vidriados, materialidad cálida y una luz tenue que funde el interior con la vista de la ciudad y las sierras.
+
+BLOQUE 6: video — video-2.mp4

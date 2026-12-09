@@ -1,0 +1,66 @@
+============================================================
+ARPON — FICHA DE PROYECTO
+Carpeta: assets/projects/casa-patio
+============================================================
+Editá el texto después de los dos puntos. No cambies los
+nombres de los campos. Notas de formato:
+  *palabra*  = palabra destacada (en gris, cursiva)
+  /          = salto de línea dentro de un título
+
+NOMBRE: Casa Patio
+ETIQUETA: Render · En proyecto
+AÑO: 2019
+LUGAR: El Terrón, Mendiolaza
+TIPO: Residencial
+ROL: Anteproyecto
+FOTOGRAFÍA: —
+CANTIDAD DE IMÁGENES: 6
+
+DESCRIPCIÓN (tarjeta en el home):
+Una casa organizada en torno a un patio que articula los volúmenes y lleva luz y verde al corazón del hogar. Grandes paños vidriados disuelven el límite entre interior y exterior, mientras el juego de llenos y vacíos ordena la vida en distintos niveles.
+
+------------------------------------------------------------
+PÁGINA DEL PROYECTO
+------------------------------------------------------------
+
+TÍTULO: Una casa / en torno al *vacío*.
+
+INTRO PÁRRAFO 1:
+Casa Patio organiza la vida alrededor de un vacío central. El patio articula los volúmenes y lleva luz y verde al corazón del hogar.
+
+INTRO PÁRRAFO 2:
+Grandes paños vidriados disuelven el límite entre interior y exterior, mientras el juego de llenos y vacíos ordena los ambientes en distintos niveles.
+
+INTRO PÁRRAFO 3:
+Una arquitectura de luz y sombra, donde el patio es a la vez centro geométrico y emocional.
+
+--- EJES (los 3 puntos clave del proyecto) ---
+
+EJE 01 — TÍTULO: Patio / *central*
+EJE 01 — TEXTO: Un vacío que organiza la planta y lleva luz y verde al corazón de la casa.
+
+EJE 02 — TÍTULO: Interior y / *exterior*
+EJE 02 — TEXTO: Grandes paños vidriados que disuelven el límite entre adentro y afuera.
+
+EJE 03 — TÍTULO: Llenos y / *vacíos*
+EJE 03 — TEXTO: Un juego de volúmenes y niveles que ordena la vida doméstica con luz y sombra.
+
+--- BLOQUES DE GALERÍA (en orden) ---
+
+BLOQUE 1: imagen completa — 02.jpg
+
+BLOQUE 2: imagen 03.jpg a la izquierda, con texto:
+  ETIQUETA: (Concepto)
+  TÍTULO: El patio / como *corazón*
+  TEXTO: El vacío central reparte luz, ventilación y vegetación a todos los ambientes. La casa mira hacia adentro y encuentra su propio paisaje.
+
+BLOQUE 3: imagen completa — 04.jpg
+
+BLOQUE 4: imagen 05.jpg a la derecha, con texto:
+  ETIQUETA: (Luz)
+  TÍTULO: Llevar el cielo / *adentro*
+  TEXTO: Los paños vidriados y las dobles alturas conducen la luz natural al interior a lo largo del día, dibujando sombras que cambian con las horas.
+
+BLOQUE 5: imagen completa — 06.jpg
+
+BLOQUE 6: video — clip.mp4

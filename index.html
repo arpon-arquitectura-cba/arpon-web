@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ARPON arquitectura — Estudio de arquitectura · Córdoba</title>
+<meta name="description" content="ARPON arquitectura — Estudio de arquitectura en Córdoba, Argentina. Obra residencial, industrial y comercial. Proyecto y dirección de obra." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@200;300;400;500;600&family=Archivo:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css?v=3" />
+<link rel="icon" href="favicon.ico" sizes="any" />
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
+<meta name="theme-color" content="#141414" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="ARPON arquitectura" />
+<meta property="og:description" content="Estudio de arquitectura en Córdoba, Argentina. Proyecto y dirección de obra." />
+<meta property="og:url" content="https://arponarquitectura.com.ar/" />
+<meta property="og:image" content="https://arponarquitectura.com.ar/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+
+</head>
+<body>
+
+<template id="__bundler_thumbnail">
+  <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <rect width="100" height="100" fill="#111"/>
+    <text x="50" y="58" font-family="Oswald, sans-serif" font-size="30" font-weight="600" fill="#fff" text-anchor="middle" letter-spacing="1">ARPON</text>
+  </svg>
+</template>
+
+<div class="progress" id="progress"></div>
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="header">
+  <a class="header__logo-link" href="index.html" aria-label="ARPON arquitectura — inicio">
+    <picture><source media="(max-width: 720px)" srcset="assets/logo/arpon-2027-isotipo-blanco.svg" /><img class="header__logo header__logo--white" src="assets/logo/arpon-2027-blanco.svg" alt="ARPON arquitectura" /></picture>
+    <picture><source media="(max-width: 720px)" srcset="assets/logo/arpon-2027-isotipo-negro.svg" /><img class="header__logo header__logo--black" src="assets/logo/arpon-2027-negro.svg" alt="ARPON arquitectura" /></picture>
+  </a>
+  <nav class="nav">
+    <a href="#proyectos">Proyectos</a>
+    <a href="#estudio">Estudio</a>
+  </nav>
+  <div class="header__right">
+    <a class="pill" href="#contacto" data-fast="1">Inicia tu proyecto</a>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="hero__stage" id="heroStage"></div>
+  <div class="hero__veil"></div>
+  <div class="hero__ticks" id="heroTicks" style="position:absolute;right:var(--pad);top:50%;transform:translateY(-50%);z-index:3;"></div>
+  <div class="hero__content">
+    <div class="hero__caption" id="heroCaption"></div>
+    <div class="hero__ticks-spacer"></div>
+  </div>
+  <div class="hero__scroll" aria-hidden="true">
+    <span>Scroll</span>
+    <span class="bar"></span>
+  </div>
+</section>
+
+<!-- ============ MANIFESTO ============ -->
+<section class="manifesto" id="intro">
+  <h2 class="manifesto__lead clip"><span class="clip__inner">Diseñamos espacios<br />para ser <em>habitados</em></span></h2>
+  <div class="manifesto__row">
+    <div class="manifesto__cols">
+      <p class="manifesto__p reveal"><span class="lead-in">ARPON arquitectura</span> es un estudio con base en Córdoba, Argentina, dedicado al proyecto y la dirección de obra para inversores particulares.</p>
+      <p class="manifesto__p reveal reveal-d1">Trabajamos cada encargo desde la escucha: entender cómo se vive un lugar antes de dibujarlo. La luz, la proporción y la materialidad guían cada decisión.</p>
+      <p class="manifesto__p reveal reveal-d2">Del primer croquis a la obra terminada, acompañamos el proceso completo —residencial, industrial y comercial— con una mirada cuidada y contemporánea.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MOSAICO de proyectos ============ -->
+<section class="mosaic" id="proyectos">
+  <div class="section-head">
+    <h2 class="clip"><span class="clip__inner">Proyectos</span></h2>
+  </div>
+  <div class="mosaic__grid" id="mosaicGrid"></div>
+</section>
+
+<!-- ============ ESTUDIO ============ -->
+<section class="estudio" id="estudio">
+  <div class="estudio__inner estudio__inner--split">
+    <div class="estudio__main">
+      <h2 class="estudio__lead reveal">Un estudio, <em>una mirada.</em> Cada proyecto, adaptado a tus necesidades.</h2>
+      <div class="estudio__grid">
+        <div class="estudio__col reveal">
+          <h3>El estudio</h3>
+          <p>ARPON arquitectura está liderado por Juan Ignacio Pons, arquitecto. Un trato directo y personal con cada cliente, de principio a fin del proyecto.</p>
+        </div>
+        <div class="estudio__col reveal reveal-d1">
+          <h3>Qué hacemos</h3>
+          <p>Proyecto y dirección de obra residencial —nuestro foco—, además de experiencia en proyectos industriales y comerciales.</p>
+        </div>
+        <div class="estudio__col reveal reveal-d2">
+          <h3>Cómo trabajamos</h3>
+          <p>Acompañamos todo el proceso, desde el anteproyecto hasta la entrega. Los legajos municipales se gestionan con equipos especializados.</p>
+        </div>
+      </div>
+      <div class="estudio__nums">
+        <div class="estudio__num reveal"><div class="big">+10</div><div class="lbl">Años de experiencia</div></div>
+        <div class="estudio__num reveal reveal-d1"><div class="big">CBA</div><div class="lbl">Córdoba, Argentina</div></div>
+        <div class="estudio__num reveal reveal-d2"><div class="big">100%</div><div class="lbl">Dirección propia</div></div>
+      </div>
+    </div>
+    <figure class="estudio__portrait reveal">
+      <div class="estudio__portrait-img">
+        <img src="assets/team/juanchi.jpeg" alt="Juan Ignacio Pons — Arquitecto" loading="lazy" />
+      </div>
+      <figcaption>
+        <span class="name">Juan Ignacio Pons</span>
+        <span class="role">Arquitecto · Project Leader</span>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ INICIA TU PROYECTO ============ -->
+<section class="contacto" id="contacto">
+  <div class="contacto__layout contacto__layout--cover">
+    <h2 class="contacto__lead contacto__lead--over reveal">Inicia tu <em>proyecto</em></h2>
+    <!-- Columna izquierda: datos -->
+    <div class="contacto__info">
+      <div class="contacto__info-bg" aria-hidden="true">
+        <img src="assets/contacto/foto-obra.jpg" alt="" loading="lazy" />
+      </div>
+      <p class="contacto__intro reveal">Contanos qué querés construir. Completá el formulario y te respondemos a la brevedad — sin vueltas, trato directo con el arquitecto.</p>
+      <div class="contacto__col reveal">
+        <div class="k">Email</div>
+        <a href="mailto:arpon.arq@gmail.com">arpon.arq@gmail.com</a>
+      </div>
+      <div class="contacto__col reveal reveal-d1">
+        <div class="k">WhatsApp</div>
+        <a href="https://wa.me/5493515141291" target="_blank" rel="noopener">+54 9 351 5141291</a>
+      </div>
+      <div class="contacto__col reveal reveal-d2">
+        <div class="k">Ubicación</div>
+        <p>Córdoba Capital, Argentina</p>
+      </div>
+    </div>
+
+    <!-- Columna derecha: formulario -->
+    <form class="contacto__form reveal reveal-d1" id="contactForm" novalidate>
+      <div class="cf-row cf-row--2">
+        <label class="cf-field">
+          <span class="cf-label">Nombre y apellido *</span>
+          <input type="text" name="nombre" required autocomplete="name" placeholder="Tu nombre" />
+        </label>
+        <label class="cf-field">
+          <span class="cf-label">Email *</span>
+          <input type="email" name="email" required autocomplete="email" placeholder="tu@email.com" />
+        </label>
+      </div>
+      <div class="cf-row cf-row--2">
+        <label class="cf-field">
+          <span class="cf-label">Teléfono / WhatsApp</span>
+          <input type="tel" name="telefono" autocomplete="tel" placeholder="+54 9 ..." />
+        </label>
+        <label class="cf-field">
+          <span class="cf-label">Ciudad *</span>
+          <input type="text" name="ubicacion" required placeholder="Ciudad / barrio / lote" />
+        </label>
+      </div>
+      <div class="cf-row">
+        <span class="cf-label">Superficie a proyectar *</span>
+        <div class="cf-chips" id="cfChipsSup" role="radiogroup" aria-label="Superficie a proyectar">
+          <label class="cf-chip"><input type="radio" name="superficie" value="Menos de 150 m²" required /><span>Menos de 150 m²</span></label>
+          <label class="cf-chip"><input type="radio" name="superficie" value="150 a 300 m²" /><span>150 a 300 m²</span></label>
+          <label class="cf-chip"><input type="radio" name="superficie" value="301 a 500 m²" /><span>301 a 500 m²</span></label>
+          <label class="cf-chip"><input type="radio" name="superficie" value="Más de 500 m²" /><span>Más de 500 m²</span></label>
+        </div>
+      </div>
+      <div class="cf-row">
+        <span class="cf-label">Tipo de proyecto *</span>
+        <div class="cf-chips" role="radiogroup" aria-label="Tipo de proyecto">
+          <label class="cf-chip"><input type="radio" name="tipo" value="Vivienda" required /><span>Vivienda</span></label>
+          <label class="cf-chip"><input type="radio" name="tipo" value="Industrial" /><span>Industrial</span></label>
+          <label class="cf-chip"><input type="radio" name="tipo" value="Comercial" /><span>Comercial</span></label>
+          <label class="cf-chip"><input type="radio" name="tipo" value="Otro" /><span>Otro</span></label>
+        </div>
+      </div>
+      <div class="cf-actions">
+        <button type="submit" class="cf-submit" id="cfSubmit"><span>Enviar consulta</span></button>
+        <p class="cf-note" id="cfNote">Te respondemos dentro de las 48&nbsp;hs hábiles.</p>
+      </div>
+      <div class="cf-success" id="cfSuccess" hidden>
+        <div class="cf-success__title">Recibimos tu consulta</div>
+        <p>Gracias por escribirnos. Te vamos a contactar a la brevedad para conversar sobre tu proyecto.</p>
+        <a class="cf-success__wa" id="cfSuccessWa" href="https://wa.me/5493515141291" target="_blank" rel="noopener"><svg class="wa-ico" viewBox="0 0 32 32" width="20" height="20" aria-hidden="true"><path fill="#25D366" d="M16.004 3.2c-7.06 0-12.8 5.74-12.8 12.8 0 2.26.59 4.46 1.71 6.4L3.2 28.8l6.58-1.67a12.74 12.74 0 0 0 6.22 1.6h.01c7.06 0 12.8-5.74 12.8-12.8s-5.75-12.73-12.81-12.73zm0 23.36h-.01a10.6 10.6 0 0 1-5.4-1.48l-.39-.23-3.9.99 1.04-3.8-.25-.4a10.55 10.55 0 0 1-1.63-5.64c0-5.86 4.77-10.63 10.64-10.63a10.6 10.6 0 0 1 10.63 10.64c0 5.86-4.77 10.55-10.73 10.55zm5.83-7.96c-.32-.16-1.89-.93-2.18-1.04-.29-.11-.5-.16-.72.16-.21.32-.82 1.04-1.01 1.25-.19.21-.37.24-.69.08-.32-.16-1.35-.5-2.57-1.59-.95-.85-1.59-1.9-1.78-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.11-.21.05-.4-.03-.56-.08-.16-.72-1.73-.98-2.37-.26-.62-.52-.54-.72-.55l-.61-.01c-.21 0-.56.08-.85.4-.29.32-1.12 1.09-1.12 2.66s1.15 3.09 1.31 3.3c.16.21 2.26 3.45 5.48 4.84.77.33 1.36.53 1.83.68.77.24 1.47.21 2.02.13.62-.09 1.89-.77 2.16-1.52.27-.75.27-1.39.19-1.52-.08-.13-.29-.21-.61-.37z"/></svg>¿Apurado? Escribinos por WhatsApp →</a>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ============ FOOTER + marquesina ============ -->
+<footer class="footer">
+  <div class="marquee marquee--social">
+    <div class="marquee__track">
+      <a href="https://instagram.com/arpon_arquitectura" target="_blank" rel="noopener"><svg class="mq-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="2.5" width="19" height="19" rx="5"></rect><circle cx="12" cy="12" r="4.2"></circle><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"></circle></svg>Instagram</a><span class="dot"></span>
+      <a href="https://www.youtube.com/@ArponArquitectura" target="_blank" rel="noopener"><svg class="mq-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5.5" width="20" height="13" rx="3.4"></rect><path d="M10.2 9.3l5 2.7-5 2.7z" fill="currentColor" stroke="none"></path></svg>YouTube</a><span class="dot"></span>
+      <a href="https://instagram.com/arpon_arquitectura" target="_blank" rel="noopener"><svg class="mq-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="2.5" width="19" height="19" rx="5"></rect><circle cx="12" cy="12" r="4.2"></circle><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"></circle></svg>Instagram</a><span class="dot"></span>
+      <a href="https://www.youtube.com/@ArponArquitectura" target="_blank" rel="noopener"><svg class="mq-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5.5" width="20" height="13" rx="3.4"></rect><path d="M10.2 9.3l5 2.7-5 2.7z" fill="currentColor" stroke="none"></path></svg>YouTube</a><span class="dot"></span>
+      <a href="https://instagram.com/arpon_arquitectura" target="_blank" rel="noopener"><svg class="mq-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="2.5" width="19" height="19" rx="5"></rect><circle cx="12" cy="12" r="4.2"></circle><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"></circle></svg>Instagram</a><span class="dot"></span>
+      <a href="https://www.youtube.com/@ArponArquitectura" target="_blank" rel="noopener"><svg class="mq-ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5.5" width="20" height="13" rx="3.4"></rect><path d="M10.2 9.3l5 2.7-5 2.7z" fill="currentColor" stroke="none"></path></svg>YouTube</a><span class="dot"></span>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <img src="assets/logo/arpon-2027-blanco.svg" alt="ARPON arquitectura" />
+    <div class="meta">© 2026 ARPON arquitectura</div>
+  </div>
+</footer>
+
+<!-- ============ OVERLAY de proyecto (vista de detalle, misma página) ============ -->
+<div class="proj-overlay" id="projOverlay" aria-hidden="true">
+  <header class="proj-overlay__bar" id="projBar">
+    <a class="header__logo-link" href="index.html" aria-label="ARPON arquitectura — inicio">
+      <picture><source media="(max-width: 720px)" srcset="assets/logo/arpon-2027-isotipo-blanco.svg" /><img class="header__logo header__logo--white" src="assets/logo/arpon-2027-blanco.svg" alt="ARPON arquitectura" /></picture>
+      <picture><source media="(max-width: 720px)" srcset="assets/logo/arpon-2027-isotipo-negro.svg" /><img class="header__logo header__logo--black" src="assets/logo/arpon-2027-negro.svg" alt="ARPON arquitectura" /></picture>
+    </a>
+    <nav class="nav">
+      <a href="#" id="projNavBack">Proyectos</a>
+      <a href="#estudio" id="projNavEstudio">Estudio</a>
+    </nav>
+    <div class="header__right">
+      <a class="pill" href="#contacto" id="projNavContacto">Inicia tu proyecto</a>
+    </div>
+  </header>
+  <div class="proj-overlay__inner" id="projBody"></div>
+</div>
+
+<script src="projects.js"></script>
+<script src="core.js"></script>
+<script src="project-overlay.js"></script>
+<script src="index.js"></script>
+<script src="contact-form.js"></script>
+<script src="https://app.arponarquitectura.com.ar/medidor.js" defer></script>
+</body>
+</html>
+
+<style id="__om-edit-overrides">
+</style>

@@ -1,0 +1,78 @@
+============================================================
+ARPON — FICHA DE PROYECTO
+Carpeta: assets/projects/casa-rocca
+============================================================
+Editá el texto después de los dos puntos. No cambies los
+nombres de los campos. Notas de formato:
+  *palabra*  = palabra destacada (en gris, cursiva)
+  /          = salto de línea dentro de un título
+
+NOMBRE: Casa Mur
+ETIQUETA: Obra construida
+AÑO: 2023
+LUGAR: Córdoba, AR
+TIPO: Residencial
+ROL: Proyecto y dirección
+FOTOGRAFÍA: ph. Gonzalo Viramonte
+CANTIDAD DE IMÁGENES: 13
+
+DESCRIPCIÓN (tarjeta en el home):
+Mur — muro, en catalán. Una vivienda construida definida por el gran tabique de hormigón de su fachada: contención del patio, privacidad y expresión a la vez.
+
+------------------------------------------------------------
+PÁGINA DEL PROYECTO
+------------------------------------------------------------
+
+TÍTULO: Hormigón visto, madera / y el *paisaje serrano*.
+
+INTRO PÁRRAFO 1:
+Casa Mur toma su nombre del catalán: mur, muro. El proyecto se define por el gran tabique de hormigón que hace la fachada de la casa —un elemento de peso rotundo que contiene el patio, resguarda la intimidad y, al mismo tiempo, se vuelve el gesto decorativo que da identidad a la obra.
+
+INTRO PÁRRAFO 2:
+La materialidad es honesta y rotunda —hormigón visto en tablas, madera de cedro en revestimientos y carpinterías, y vidrio que lleva la vista hasta el horizonte. No hay capas que oculten la estructura: lo que se ve es lo que sostiene.
+
+INTRO PÁRRAFO 3:
+El resultado es una casa que se siente parte del lugar. El paisaje entra por todas las ventanas; la roca, la vegetación autóctona y la luz del atardecer son los protagonistas que cambian con las estaciones.
+
+--- EJES (los 3 puntos clave del proyecto) ---
+
+EJE 01 — TÍTULO: El *mur*: / peso y presencia
+EJE 01 — TEXTO: El gran tabique de hormigón define la fachada: contiene el patio, filtra las miradas y le da nombre e identidad a la casa. Contención, privacidad y ornamento en un solo elemento.
+
+EJE 02 — TÍTULO: Materialidad / *honesta*
+EJE 02 — TEXTO: Hormigón visto en tablas, madera de cedro y vidrio. No hay capas ni revestimientos que oculten la estructura: lo que se ve es lo que sostiene.
+
+EJE 03 — TÍTULO: Apertura al / *entorno*
+EJE 03 — TEXTO: El paisaje entra por todas las ventanas. La roca, la vegetación autóctona y la luz del atardecer son los protagonistas que cambian con las estaciones.
+
+--- BLOQUES DE GALERÍA (en orden) ---
+
+BLOQUE 1: imagen completa — 02.jpg
+
+BLOQUE 2: imagen 11.jpg a la izquierda, con texto:
+  ETIQUETA: (Concepto)
+  TÍTULO: Un muro que / *protege y expresa*
+  TEXTO: El tabique de hormigón no es solo contención del patio: es filtro de privacidad hacia la calle y la pieza que define la imagen de la casa. Su peso y su textura en tablas hacen de la fachada una declaración.
+
+BLOQUE 3: imagen completa — 03.jpg
+
+BLOQUE 4: dos imágenes juntas — 05.jpg + 06.jpg
+
+BLOQUE 5: imagen 04.jpg a la derecha, con texto:
+  ETIQUETA: (Interior)
+  TÍTULO: Un espacio *continuo* / hacia el exterior
+  TEXTO: La planta social se abre en un solo gesto hacia el patio. Cocina, comedor y estar fluyen sin interrupciones, y las carpinterías desaparecen cuando se abren, borrando el límite entre adentro y afuera.
+
+BLOQUE 6: imagen completa — 10.jpg
+
+BLOQUE 7: imagen 08.jpg a la izquierda, con texto:
+  ETIQUETA: (Intimidad)
+  TÍTULO: El descanso / mira al *monte*
+  TEXTO: Los dormitorios se reservan en el volumen apoyado, con aberturas medidas que enmarcan el paisaje y preservan la calma. Madera y luz cálida para el refugio.
+
+BLOQUE 8: imagen 13.jpg a la derecha, con texto:
+  ETIQUETA: (Estructura)
+  TÍTULO: Lo que se ve / es lo que *sostiene*
+  TEXTO: El voladizo de hormigón se exhibe sin revestir. La estructura es, a la vez, la expresión: una arquitectura sin disfraz, donde el material trabaja a la vista.
+
+BLOQUE 9: imagen completa — 09.jpg

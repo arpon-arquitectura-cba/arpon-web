@@ -1,0 +1,68 @@
+============================================================
+ARPON — FICHA DE PROYECTO
+Carpeta: assets/projects/casa-viga
+============================================================
+Editá el texto después de los dos puntos. No cambies los
+nombres de los campos. Notas de formato:
+  *palabra*  = palabra destacada (en gris, cursiva)
+  /          = salto de línea dentro de un título
+
+NOMBRE: Casa Viga
+ETIQUETA: Render · En proyecto
+AÑO: —
+LUGAR: Córdoba, AR
+TIPO: Residencial
+ROL: Anteproyecto
+FOTOGRAFÍA: —
+CANTIDAD DE IMÁGENES: 9
+
+DESCRIPCIÓN (tarjeta en el home):
+Una gran viga de hormigón en voladizo define la casa: flota sobre la piedra, cobija el acceso y enmarca el paisaje hacia el horizonte.
+
+------------------------------------------------------------
+PÁGINA DEL PROYECTO
+------------------------------------------------------------
+
+TÍTULO: Una viga que *flota* / sobre el paisaje.
+
+INTRO PÁRRAFO 1:
+Casa Viga se define por un único gesto estructural: una gran viga habitada de hormigón que vuela sobre el terreno, cobija el acceso y ordena todo el proyecto debajo y encima de ella.
+
+INTRO PÁRRAFO 2:
+La materialidad es elemental —hormigón visto, listones de madera y piedra del lugar en los muros de contención. Tres materiales que envejecen bien y anclan la casa a su ladera.
+
+INTRO PÁRRAFO 3:
+Debajo del voladizo, la vida se abre al horizonte: la planta social fluye hacia las terrazas y el paisaje entra sin interrupciones.
+
+--- EJES (los 3 puntos clave del proyecto) ---
+
+EJE 01 — TÍTULO: La viga / *habitada*
+EJE 01 — TEXTO: Un único gesto estructural organiza el proyecto: el volumen que vuela contiene la vida y define la imagen de la casa.
+
+EJE 02 — TÍTULO: Anclaje de / *piedra*
+EJE 02 — TEXTO: Muros de piedra del lugar reciben la estructura y amarran la casa a la ladera, entre terrazas y vegetación.
+
+EJE 03 — TÍTULO: Vivir bajo el / *voladizo*
+EJE 03 — TEXTO: El espacio protegido bajo la viga se abre al horizonte: sombra, acceso y expansión en un mismo lugar.
+
+--- BLOQUES DE GALERÍA (en orden) ---
+
+BLOQUE 1: imagen completa — 02.jpg
+
+BLOQUE 2: imagen 07.jpg a la izquierda, con texto:
+  ETIQUETA: (Concepto)
+  TÍTULO: El voladizo / como *gesto*
+  TEXTO: La viga de hormigón se proyecta sobre el acceso y lo convierte en un umbral protegido. La estructura no se esconde: es la imagen, el techo y el nombre de la casa.
+
+BLOQUE 3: imagen completa — 09.jpg
+
+BLOQUE 4: imagen 08.jpg a la derecha, con texto:
+  ETIQUETA: (Materialidad)
+  TÍTULO: Piedra, madera / y *hormigón*
+  TEXTO: Los muros de piedra del lugar reciben el peso del voladizo y acompañan el recorrido de acceso. Arriba, la madera templa el hormigón y da calidez a los volúmenes.
+
+BLOQUE 5: dos imágenes juntas — 03.jpg + 05.jpg
+
+BLOQUE 6: dos imágenes juntas — 04.jpg + 06.jpg
+
+BLOQUE 7: video en loop, ancho completo — video-1.mp4

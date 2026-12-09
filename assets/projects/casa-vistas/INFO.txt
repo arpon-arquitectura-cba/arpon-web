@@ -1,0 +1,64 @@
+============================================================
+ARPON — FICHA DE PROYECTO
+Carpeta: assets/projects/casa-vistas
+============================================================
+Editá el texto después de los dos puntos. No cambies los
+nombres de los campos. Notas de formato:
+  *palabra*  = palabra destacada (en gris, cursiva)
+  /          = salto de línea dentro de un título
+
+NOMBRE: Casa Vistas
+ETIQUETA: Render · En proyecto
+AÑO: —
+LUGAR: Córdoba, AR
+TIPO: Residencial
+ROL: Anteproyecto
+FOTOGRAFÍA: —
+CANTIDAD DE IMÁGENES: 7
+
+DESCRIPCIÓN (tarjeta en el home):
+El paisaje como protagonista. Grandes aberturas enmarcan las vistas y los ambientes se abren en terraza hacia el horizonte.
+
+------------------------------------------------------------
+PÁGINA DEL PROYECTO
+------------------------------------------------------------
+
+TÍTULO: El paisaje como / *protagonista*.
+
+INTRO PÁRRAFO 1:
+Casa Vistas se organiza para mirar. Cada ambiente principal se orienta hacia el panorama, y las aberturas se dimensionan para enmarcar el horizonte.
+
+INTRO PÁRRAFO 2:
+Las terrazas y expansiones extienden la vida hacia afuera, difuminando el límite entre la casa y el paisaje serrano.
+
+INTRO PÁRRAFO 3:
+Una vivienda que pone el entorno en el centro de la experiencia.
+
+--- EJES (los 3 puntos clave del proyecto) ---
+
+EJE 01 — TÍTULO: Orientación / a la *vista*
+EJE 01 — TEXTO: Cada ambiente principal mira al paisaje; la planta se organiza para no perder el panorama.
+
+EJE 02 — TÍTULO: Aberturas / *marco*
+EJE 02 — TEXTO: Vidrio dimensionado para enmarcar el horizonte e incorporarlo a la vida interior.
+
+EJE 03 — TÍTULO: Vida en / *terraza*
+EJE 03 — TEXTO: Expansiones que difuminan el límite entre la casa y el entorno serrano.
+
+--- BLOQUES DE GALERÍA (en orden) ---
+
+BLOQUE 1: imagen completa — 02.jpg
+
+BLOQUE 2: imagen 03.jpg a la izquierda, con texto:
+  ETIQUETA: (Concepto)
+  TÍTULO: Enmarcar el / *horizonte*
+  TEXTO: Las aberturas se piensan como cuadros: cada una captura una porción del paisaje y la incorpora a la vida interior. La vista es el verdadero revestimiento de la casa.
+
+BLOQUE 3: imagen completa — 04.jpg
+
+BLOQUE 4: imagen 05.jpg a la derecha, con texto:
+  ETIQUETA: (Apertura)
+  TÍTULO: Vivir / hacia *afuera*
+  TEXTO: Terrazas y grandes paños vidriados extienden los ambientes al exterior. La casa respira con el paisaje y se abre al sol y al aire de las sierras.
+
+BLOQUE 5: dos imágenes juntas — 06.jpg + 07.jpg

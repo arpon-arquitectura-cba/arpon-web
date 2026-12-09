@@ -1,0 +1,6 @@
+# Lo que NO va al repositorio de la web
+*.bak
+desktop.ini
+Thumbs.db
+.DS_Store
+*.gdoc

@@ -1,0 +1,93 @@
+============================================================
+ARPON — FICHA DE PROYECTO
+Carpeta: assets/projects/casa-versante
+============================================================
+Editá el texto después de los dos puntos. No cambies los
+nombres de los campos. Notas de formato:
+  *palabra*  = palabra destacada (en gris, cursiva)
+  /          = salto de línea dentro de un título
+
+NOMBRE: Casa Versante
+ETIQUETA: Render · En proyecto
+AÑO: —
+LUGAR: Vistas de la Deseada, Córdoba
+TIPO: Residencial
+ROL: Anteproyecto
+FOTOGRAFÍA: —
+CANTIDAD DE IMÁGENES: 17 (+ 5 especiales: corte-base, corte-seccion, corte-dormitorios, cocina-abierta, cocina-cerrada)
+(10–17 = interiores y pileta extraídas del HTML: 10 doble altura, 11 estar, 12 lucernario, 13 estar de noche, 14 atardecer en el estar, 15 family room, 16 sala de cine, 17 pileta hacia el valle)
+
+DESCRIPCIÓN (tarjeta en el home):
+Una casa que se entierra en la ladera. La cubierta verde continúa la montaña, el frente pasa desapercibido y todo se abre al valle y al sol del oeste.
+
+------------------------------------------------------------
+PÁGINA DEL PROYECTO
+------------------------------------------------------------
+
+TÍTULO: Enterrarse para / abrirse al *valle*.
+
+INTRO PÁRRAFO 1:
+Casa Versante toma su nombre de la ladera que la recibe: la casa se entierra en la pendiente y deja que la cubierta verde continúe la línea de la montaña. Desde la calle, un frente que quiere pasar desapercibido.
+
+INTRO PÁRRAFO 2:
+Hacia el contrafrente, la estrategia se invierte: la casa se abre por completo al valle, con una doble altura llena de luz y una pileta que hace de borde de agua contra el paisaje.
+
+INTRO PÁRRAFO 3:
+Hormigón visto, flexibilidad y sol del oeste: los espacios se adaptan —la cocina se cierra o se abre según el momento— y el atardecer es protagonista dentro de la casa.
+
+--- EJES (los 3 puntos clave del proyecto) ---
+
+EJE 01 — TÍTULO: Enterrarse en / la *ladera*
+EJE 01 — TEXTO: La casa se hunde en la pendiente y la cubierta verde continúa la montaña: una quinta fachada que devuelve al paisaje lo que la obra ocupa.
+
+EJE 02 — TÍTULO: Abierta al valle / y al *oeste*
+EJE 02 — TEXTO: El contrafrente vidriado y la doble altura capturan las vistas y el sol del atardecer, con la pileta como borde de agua contra el valle.
+
+EJE 03 — TÍTULO: Espacios / *flexibles*
+EJE 03 — TEXTO: La cocina se cierra o se abre según el momento: la planta se transforma sin perder la continuidad del espacio social.
+
+--- BLOQUES DE GALERÍA (en orden) ---
+
+BLOQUE 1: imagen completa — 01.jpg
+(HERO de la página del proyecto: 02.jpg)
+
+BLOQUE 2: imagen 04.jpg a la izquierda, con texto:
+  ETIQUETA: (Concepto)
+  TÍTULO: Un frente que quiere / pasar *desapercibido*
+  TEXTO: La casa se hunde en la pendiente y ofrece a la calle solo su cubierta verde y el plano de acceso. La montaña sigue su curso por encima de la vivienda: la arquitectura cede el protagonismo al paisaje.
+
+BLOQUE 3: WIPE animado (revelado al scroll, de izquierda a derecha) —
+  fija: 07.jpg → revela: corte-seccion.jpg → luego: corte-dormitorios.jpg
+  TÍTULO: La casa se entierra / en la ladera.
+
+BLOQUE 4: imagen 14.jpg (el atardecer entra al estar) a la derecha, con texto:
+  ETIQUETA: (Interior)
+  TÍTULO: Enterrados, y sin embargo / llenos de *luz*
+  TEXTO: Hacia el valle la casa se despliega en dos niveles vidriados: la doble altura del estar captura el sol del oeste y borra el límite con la pileta y el horizonte.
+
+BLOQUE 5: imagen completa — 10.jpg (doble altura hacia la pileta)
+
+BLOQUE 6: dos imágenes juntas — 11.jpg + 13.jpg (estar / estar de noche)
+
+BLOQUE 7: imagen 12.jpg (lucera) a la izquierda, con texto:
+  ETIQUETA: (Luz cenital)
+  TÍTULO: Una gran lucera / sobre la *escalera*
+  TEXTO: El vacío de la escalera se corona con una lucera que baña de luz natural el corazón de la casa. El sol recorre el hormigón a lo largo del día y acompaña el ascenso entre los dos niveles.
+
+BLOQUE 8: WIPE animado (revelado al scroll, de derecha a izquierda) —
+  base: cocina-abierta.jpg → revela: cocina-cerrada.jpg
+  TÍTULO: Cocina cerrada / o abierta.
+  TEXTO: El espacio se adapta a las necesidades del momento.
+
+BLOQUE 9: dos imágenes juntas — 15.jpg + 16.jpg (family room / sala de cine)
+
+BLOQUE 10: imagen completa — 06.jpg
+
+BLOQUE 11: dos imágenes juntas — 08.jpg + 09.jpg
+
+BLOQUE 12: imagen 17.jpg (pileta hacia el valle) a la derecha, con texto:
+  ETIQUETA: (La pileta)
+  TÍTULO: Un borde de agua / contra el *valle*
+  TEXTO: La pileta se extiende hasta el límite del terreno y desaparece contra el paisaje: agua, sierras y cielo en un mismo plano. Al atardecer, el reflejo duplica el horizonte.
+
+BLOQUE 13: dos imágenes juntas — 03.jpg + 05.jpg

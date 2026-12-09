@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /arpon-app/
+
+Sitemap: https://arponarquitectura.com.ar/sitemap.xml

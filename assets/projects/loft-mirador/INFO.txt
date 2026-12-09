@@ -1,0 +1,66 @@
+============================================================
+ARPON — FICHA DE PROYECTO
+Carpeta: assets/projects/loft-mirador
+============================================================
+Editá el texto después de los dos puntos. No cambies los
+nombres de los campos. Notas de formato:
+  *palabra*  = palabra destacada (en gris, cursiva)
+  /          = salto de línea dentro de un título
+
+NOMBRE: Loft Mirador
+ETIQUETA: Obra construida
+AÑO: 2015
+LUGAR: Agua de Oro, Córdoba
+TIPO: Residencial
+ROL: Proyecto y dirección
+FOTOGRAFÍA: —
+CANTIDAD DE IMÁGENES: 9
+
+DESCRIPCIÓN (tarjeta en el home):
+Un refugio que se eleva por encima de la copa de los árboles para conquistar las vistas a las sierras. La estrategia fue despegar el volumen de la línea de vegetación ganando altura, coronando la casa con una terraza mirador.
+
+------------------------------------------------------------
+PÁGINA DEL PROYECTO
+------------------------------------------------------------
+
+TÍTULO: Un refugio que se / eleva sobre el *monte*.
+
+INTRO PÁRRAFO 1:
+Loft Mirador nace de un deseo simple: ver las sierras. Para lograrlo, el proyecto despega de la línea de vegetación y gana altura, asomando por encima de la copa de los árboles.
+
+INTRO PÁRRAFO 2:
+El volumen se corona con una terraza mirador, el punto culminante del recorrido y el lugar desde donde el paisaje se entrega completo.
+
+INTRO PÁRRAFO 3:
+Materialidad sobria —piedra, madera y hormigón— para un refugio que pertenece al lugar y mira más allá de él.
+
+--- EJES (los 3 puntos clave del proyecto) ---
+
+EJE 01 — TÍTULO: Ganar / *altura*
+EJE 01 — TEXTO: El volumen se eleva sobre la vegetación para conquistar las vistas a las sierras.
+
+EJE 02 — TÍTULO: Terraza / *mirador*
+EJE 02 — TEXTO: La cubierta habitable corona el recorrido y entrega el paisaje en todas las direcciones.
+
+EJE 03 — TÍTULO: Refugio / *serrano*
+EJE 03 — TEXTO: Piedra, madera y hormigón para una casa que pertenece al monte y lo contempla.
+
+--- BLOQUES DE GALERÍA (en orden) ---
+
+BLOQUE 1: imagen completa — 02.jpg
+
+BLOQUE 2: imagen 04.jpg a la izquierda, con texto:
+  ETIQUETA: (Estrategia)
+  TÍTULO: Despegar de la / línea de *vegetación*
+  TEXTO: Ganar altura fue la decisión de proyecto: elevar el volumen para superar la copa de los árboles y acceder a las vistas que el nivel del suelo negaba.
+
+BLOQUE 3: imagen completa — 05.jpg
+
+BLOQUE 4: dos imágenes juntas — 03.jpg + 06.jpg
+
+BLOQUE 5: imagen 07.jpg a la derecha, con texto:
+  ETIQUETA: (Interior)
+  TÍTULO: Ascender / hacia la *luz*
+  TEXTO: El recorrido interior es un ascenso: la escalera conduce desde el refugio íntimo hasta la terraza mirador, donde la casa se abre por completo al paisaje.
+
+BLOQUE 6: dos imágenes juntas — 08.jpg + 09.jpg
