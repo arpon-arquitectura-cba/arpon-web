@@ -1,0 +1,7 @@
+# ARPON web: que los navegadores consulten siempre si hay versión nueva del código
+# (las imágenes llevan ?v=N desde core.js y sí se guardan)
+<IfModule mod_headers.c>
+<FilesMatch "\.(html|js|css|xml|txt)$">
+Header set Cache-Control "no-cache"
+</FilesMatch>
+</IfModule>
