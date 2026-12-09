@@ -47,6 +47,46 @@ const PROJECTS = [
     },
   },
   {
+    slug: "casa-frame",
+    name: "Casa Frame",
+    tone: 1,
+    tag: "Obra construida",
+    year: "2025",
+    place: "La Deseada, Córdoba",
+    type: "Residencial",
+    role: "Proyecto y dirección",
+    photo: null,
+    desc: "Dos volúmenes separados y un ingreso entre ambos, enmarcado por vigas metálicas: el marco que le da nombre a la casa. Madera sobre piedra, abierta al patio, la pileta y las Sierras Chicas.",
+    count: 13,
+    story: {
+      intro: {
+        heading: "Dos volúmenes<br>y un <em>marco</em>.",
+        body: [
+          "El nombre nace de un pedido: la casa necesitaba un área privada e independiente, separada de la vivienda, para dar clases particulares.",
+          "Al separar ese volumen del resto, el ingreso quedó en el medio de los dos. Las vigas metálicas que cruzan de uno a otro lo enmarcan y dibujan el cuadro: el frame.",
+          "El resto lo hacen dos materiales: un volumen revestido en listones de madera sobre un basamento de piedra, abierto al patio, la pileta y las Sierras Chicas."
+        ]
+      },
+      blocks: [
+        { t: "full", img: 2 },
+        { t: "row", img: 3, side: "left", label: "(El nombre)", heading: "Un ingreso<br><em>enmarcado</em>", body: "Entre la casa y el volumen independiente queda el acceso. Las vigas metálicas cruzan de un lado al otro y arman el marco por el que se entra." },
+        { t: "full", img: 4 },
+        { t: "row", img: 5, side: "right", label: "(Acceso)", heading: "Entrar entre<br><em>muros de piedra</em>", body: "Se entra entre muros de piedra y la casa se abre al paisaje." },
+        { t: "duo", imgs: [6, 7] },
+        { t: "full", img: 8 },
+        { t: "row", img: 9, side: "left", label: "(Revestimiento)", heading: "Listón<br>por <em>listón</em>", body: "Del perfil a la fachada terminada: listones símil madera colocados uno a uno sobre una estructura metálica, que se encuentran con la piedra del basamento y enmarcan las aberturas." },
+        { t: "duo", imgs: [10, 11] },
+        { t: "full", img: 12 },
+        { t: "full", img: 13 }
+      ],
+      ejes: [
+        { num: "01", title: "El <em>frame</em>", body: "Dos volúmenes separados y un ingreso entre ambos, enmarcado por las vigas metálicas que los cruzan. De ahí el nombre." },
+        { num: "02", title: "Un área<br><em>independiente</em>", body: "Un espacio privado y aparte de la casa, pensado para dar clases particulares sin mezclarse con la vida doméstica." },
+        { num: "03", title: "Madera sobre<br><em>piedra</em>", body: "Listones de madera sobre un basamento de piedra; adentro, hormigón visto, madera maciza y mármol negro en un estar, comedor y cocina continuos." }
+      ]
+    },
+  },
+  {
     slug: "casa-vinter",
     name: "Casa Vinter",
     tone: 2,
@@ -281,7 +321,7 @@ const PROJECTS = [
     role: "Anteproyecto",
     photo: null,
     desc: "Una casa organizada en torno a un patio que articula los volúmenes y lleva luz y verde al corazón del hogar. Grandes paños vidriados disuelven el límite entre interior y exterior, mientras el juego de llenos y vacíos ordena la vida en distintos niveles.",
-    count: 6,
+    count: 11,
     video: { file: "clip.mp4", w: 1080, h: 1080 }, // maqueta animada, al final de la galería
     story: {
       intro: {
@@ -298,6 +338,10 @@ const PROJECTS = [
         { t: "full", img: 4 },
         { t: "row", img: 5, side: "right", label: "(Luz)", heading: "Llevar el cielo<br><em>adentro</em>", body: "Los paños vidriados y las dobles alturas conducen la luz natural al interior a lo largo del día, dibujando sombras que cambian con las horas." },
         { t: "full", img: 6 },
+        { t: "duo", imgs: [7, 8] },
+        { t: "full", img: 9 },
+        { t: "full", img: 10 },
+        { t: "full", img: 11 },
         { t: "video", file: "clip.mp4" }
       ],
       ejes: [

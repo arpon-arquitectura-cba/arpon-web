@@ -1,0 +1,21 @@
+============================================================
+ARPON — FICHA DE PROYECTO
+Carpeta: assets/projects/casa-frame
+============================================================
+(9/12/2026: proyecto nuevo. Textos armados con los de los carruseles de Instagram; BORRADOR hasta que Juanchi los apruebe.
+ Imágenes 2K de Instagram; ver "_de donde sale cada una.txt". Los datos que usa la web están en projects.js.)
+
+NOMBRE: Casa Frame
+ETIQUETA: Obra construida
+AÑO: 2025
+LUGAR: La Deseada, Córdoba
+TIPO: Residencial
+ROL: Proyecto y dirección
+FOTOGRAFÍA: —
+CANTIDAD DE IMÁGENES: 13
+
+ORIGEN DEL NOMBRE (contado por Juanchi el 9/12/2026): el cliente pedía un área privada, aparte de la casa, para dar clases
+particulares (maestra de primaria). Al separar ese volumen, el ingreso quedó en el medio de los dos volúmenes, enmarcado por las
+vigas metálicas que cruzan y generan el cuadro. Por eso Casa Frame.
+
+Los textos vigentes están en projects.js (slug casa-frame). Siguen siendo BORRADOR hasta su OK.

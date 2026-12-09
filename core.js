@@ -3,7 +3,7 @@
    ============================================================ */
 window.ARPON = (function () {
   const pad2 = (n) => String(n).padStart(2, "0");
-  const VER = "8"; // subí este número al reemplazar imágenes para refrescar caché
+  const VER = "9"; // subí este número al reemplazar imágenes para refrescar caché
   const imgSrc = (slug, n) => `assets/projects/${slug}/${pad2(n)}.jpg?v=${VER}`;
 
   /* media con fallback elegante a placeholder B/N */

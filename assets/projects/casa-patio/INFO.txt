@@ -14,7 +14,7 @@ LUGAR: El Terrón, Mendiolaza
 TIPO: Residencial
 ROL: Anteproyecto
 FOTOGRAFÍA: —
-CANTIDAD DE IMÁGENES: 6
+CANTIDAD DE IMÁGENES: 11
 
 DESCRIPCIÓN (tarjeta en el home):
 Una casa organizada en torno a un patio que articula los volúmenes y lleva luz y verde al corazón del hogar. Grandes paños vidriados disuelven el límite entre interior y exterior, mientras el juego de llenos y vacíos ordena la vida en distintos niveles.
@@ -63,4 +63,14 @@ BLOQUE 4: imagen 05.jpg a la derecha, con texto:
 
 BLOQUE 5: imagen completa — 06.jpg
 
-BLOQUE 6: video — clip.mp4
+BLOQUE 6: dos imágenes — 07.jpg y 08.jpg
+
+BLOQUE 7: imagen completa — 09.jpg
+
+BLOQUE 8: imagen completa — 10.jpg
+
+BLOQUE 9: imagen completa — 11.jpg
+
+BLOQUE 10: video — clip.mp4
+
+(9/12/2026: imágenes cambiadas por las 2K de Instagram; ver "_de donde sale cada una.txt")
