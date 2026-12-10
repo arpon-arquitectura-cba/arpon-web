@@ -1,7 +1,7 @@
 <?php
 /* ARPON · formulario "Inicia tu proyecto" (10/12/2026)
-   Recibe la consulta de la web y la manda por correo al estudio desde el propio hosting (Ferozo).
-   Reemplaza a FormSubmit. Este repositorio es PÚBLICO: acá no va ninguna clave.
+   Recibe la consulta de la web y la manda por correo al estudio con el conector de Gmail del estudio
+   (el mismo de la app; Ferozo no deja usar mail() de PHP). Reemplaza a FormSubmit. Este repositorio es PÚBLICO: acá no va ninguna clave.
    Además guarda una copia de cada consulta fuera de la web (storagedir/arpon-privado/web-consultas.log),
    por si algún correo no llega. */
 
@@ -10,7 +10,6 @@ header('Content-Type: application/json; charset=utf-8');
 header('Cache-Control: no-store');
 
 const DESTINO   = 'arpon.arq@gmail.com';
-const REMITENTE = 'web@arponarquitectura.com.ar';
 const MAX_POR_HORA = 5;   // por IP
 
 function responder(int $codigo, array $datos): never {
@@ -87,27 +86,61 @@ if (is_dir($privado) && is_writable($privado)) {
 }
 
 $asunto = 'Nueva consulta — Inicia tu proyecto (' . $tipo . ')';
-$cuerpo = "Llegó una consulta desde arponarquitectura.com.ar\n\n"
-        . "Nombre: $nombre\n"
-        . "Email: $email\n"
-        . 'Teléfono: ' . ($telefono !== '' ? $telefono : '—') . "\n"
-        . "Ciudad: $ubicacion\n"
-        . 'Superficie: ' . ($superficie !== '' ? $superficie : '—') . "\n"
-        . "Tipo de proyecto: $tipo\n\n"
-        . "Mensaje:\n" . ($mensaje !== '' ? $mensaje : '—') . "\n\n"
-        . "—\nPara contestar, respondé este correo (va a $email).\n";
+$filas = [
+    'Nombre' => $nombre, 'Email' => $email, 'Teléfono' => $telefono !== '' ? $telefono : '—', 'Ciudad' => $ubicacion,
+    'Superficie' => $superficie !== '' ? $superficie : '—', 'Tipo de proyecto' => $tipo,
+];
+$texto = "Llegó una consulta desde arponarquitectura.com.ar\n\n";
+foreach ($filas as $k => $v) $texto .= "$k: $v\n";
+$texto .= "\nMensaje:\n" . ($mensaje !== '' ? $mensaje : '—') . "\n\nPara contestar, escribile a $email\n";
 
-$encabezados = implode("\r\n", [
-    'From: =?UTF-8?B?' . base64_encode('Web ARPON') . '?= <' . REMITENTE . '>',
-    'Reply-To: =?UTF-8?B?' . base64_encode($nombre) . '?= <' . $email . '>',
-    'MIME-Version: 1.0',
-    'Content-Type: text/plain; charset=UTF-8',
-    'Content-Transfer-Encoding: 8bit',
-    'X-Mailer: ARPON web',
-]);
+$e = fn(string $s): string => htmlspecialchars($s, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
+$f = 'font-family:Helvetica,Arial,sans-serif;';
+$html = '<div style="background:#F0EFEC;padding:28px 0;"><table role="presentation" width="600" align="center" cellpadding="0" cellspacing="0" border="0" style="background:#ffffff;">'
+      . '<tr><td style="padding:34px 40px 10px;' . $f . 'font-size:21px;color:#141414;font-weight:bold;">Nueva consulta desde la web</td></tr>'
+      . '<tr><td style="padding:0 40px 18px;' . $f . 'font-size:14px;color:#6e6d68;">Formulario "Inicia tu proyecto" · arponarquitectura.com.ar</td></tr>'
+      . '<tr><td style="padding:0 40px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">';
+foreach ($filas as $k => $v) {
+    $html .= '<tr><td style="padding:9px 0;border-top:1px solid #e6e5e1;' . $f . 'font-size:14px;color:#6e6d68;width:150px;">' . $e($k) . '</td>'
+           . '<td style="padding:9px 0;border-top:1px solid #e6e5e1;' . $f . 'font-size:15px;color:#141414;">' . $e($v) . '</td></tr>';
+}
+$html .= '</table></td></tr>'
+       . '<tr><td style="padding:18px 40px 6px;' . $f . 'font-size:14px;color:#6e6d68;">Mensaje</td></tr>'
+       . '<tr><td style="padding:0 40px 24px;' . $f . 'font-size:15.5px;line-height:1.55;color:#141414;">' . nl2br($e($mensaje !== '' ? $mensaje : '—')) . '</td></tr>'
+       . '<tr><td style="padding:0 40px 36px;"><a href="mailto:' . $e($email) . '?subject=' . rawurlencode('ARPON arquitectura — tu consulta') . '" style="display:inline-block;padding:14px 26px;background:#141414;color:#F0EFEC;border-radius:40px;' . $f . 'font-size:15px;font-weight:bold;text-decoration:none;">Responderle a ' . $e($nombre) . '</a></td></tr>'
+       . '</table></div>';
 
-$ok = @mail(DESTINO, '=?UTF-8?B?' . base64_encode($asunto) . '?=', $cuerpo, $encabezados, '-f' . REMITENTE);
+/* Se manda con el conector de correo del estudio (Apps Script con la cuenta arpon.arq@gmail.com), el mismo que usa la app.
+   La dirección y el código secreto están en la configuración privada del servidor, nunca en este repositorio. */
+function mandar_por_conector(string $para, string $asunto, string $html, string $texto): bool {
+    $ruta = dirname(__DIR__, 3) . '/storagedir/arpon-privado/config.php';
+    if (!@is_file($ruta)) return false;
+    $c = require $ruta;
+    $url = (string)($c['google_correo_url'] ?? '');
+    $secreto = (string)($c['google_secreto'] ?? '');
+    if ($url === '' || $secreto === '' || !function_exists('curl_init')) return false;
+    $ch = curl_init($url);
+    curl_setopt_array($ch, [
+        CURLOPT_POST => true,
+        CURLOPT_POSTFIELDS => json_encode(['secreto' => $secreto, 'accion' => 'enviar', 'para' => $para, 'asunto' => $asunto,
+                                           'html' => $html, 'texto' => $texto], JSON_UNESCAPED_UNICODE),
+        CURLOPT_HTTPHEADER => ['Content-Type: application/json'],
+        CURLOPT_RETURNTRANSFER => true,
+        CURLOPT_FOLLOWLOCATION => true,
+        CURLOPT_TIMEOUT => 12,
+        CURLOPT_CONNECTTIMEOUT => 6,
+    ]);
+    $cuerpo = curl_exec($ch);
+    curl_close($ch);
+    $r = json_decode((string)$cuerpo, true);
+    return is_array($r) && !empty($r['ok']);
+}
 
+try {
+    $ok = mandar_por_conector(DESTINO, $asunto, $html, $texto);
+} catch (Throwable $err) {
+    $ok = false;
+}
 if (!$ok) {
     responder(502, ['ok' => false, 'error' => 'correo']);
 }
