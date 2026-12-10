@@ -325,7 +325,7 @@ body.page-solid .pill { background: var(--ink); color: #fff; border-color: var(-
   padding: 0 var(--pad); margin-bottom: clamp(28px,4vh,52px); gap: 24px;
 }
 /* que el header fijo no tape los títulos al navegar por anclas (solo desktop; en mobile rompe el snap) */
-@media (min-width: 761px) { #proyectos, #estudio, #contacto { scroll-margin-top: 84px; } }
+@media (min-width: 761px) { #proyectos, #estudio, #contacto, #app { scroll-margin-top: 84px; } }
 .section-head h2 { font-family: var(--font-display); text-transform: uppercase; font-size: clamp(30px,4vw,64px); line-height: .9; margin: 0; }
 .section-head .count { font-family: var(--font-cond); font-size: 13px; letter-spacing: .2em; color: var(--mute); text-transform: uppercase; }
 
@@ -1154,7 +1154,7 @@ body.page-solid .pill { background: var(--ink); color: #fff; border-color: var(-
 
 
 /* ============ BANNER DE LA APP (9/12/2026) ============ */
-.appb{position:relative;overflow:hidden;height:min(780px,92vh);min-height:600px;background:#e9e8e4 url(assets/app/fondo.jpg) center/cover no-repeat;color:var(--ink)}
+.appb{position:relative;overflow:hidden;height:min(780px,calc(100vh - 80px));min-height:600px;background:#e9e8e4 url(assets/app/fondo.jpg) center/cover no-repeat;color:var(--ink)}
 .appb__txt{position:absolute;z-index:2;left:max(56px,calc(50% - 664px));top:50%;transform:translateY(-50%);width:min(520px,44vw)}
 .appb__txt.reveal,.appb__txt.reveal.in{transform:translateY(-50%)}
 .appb__eti{font-size:var(--t-ui);color:var(--mute)}

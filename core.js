@@ -88,20 +88,22 @@ document.addEventListener("DOMContentLoaded", function () {
      el formulario a la vista; si no entra en la pantalla, arranca justo debajo de la barra. */
   function destinoAncla(target) {
     const base = target.getBoundingClientRect().top + window.scrollY - 4;
-    if (target.id !== "contacto") return base;
-    const caja = target.querySelector(".contacto__layout");
+    /* contacto y el banner de la app: que la barra no los tape */
+    if (target.id !== "contacto" && target.id !== "app") return base;
+    const caja = target.id === "app" ? target : target.querySelector(".contacto__layout");
     if (!caja) return base;
     const barra = document.getElementById("header");
     const altoBarra = barra ? barra.offsetHeight : 0;
     const r = caja.getBoundingClientRect();
     const libre = window.innerHeight - altoBarra;
-    const aire = r.height <= libre ? (libre - r.height) / 2 : 16;
+    /* el banner de la app arranca justo debajo de la barra; contacto, centrado */
+    const aire = target.id === "app" ? 0 : (r.height <= libre ? (libre - r.height) / 2 : 16);
     return Math.max(0, r.top + window.scrollY - altoBarra - aire);
   }
-  /* si se llega desde otra página con #contacto (por ejemplo desde app.html), acomodar igual */
-  if (location.hash === "#contacto") {
+  /* si se llega desde otra página con #contacto o #app (por ejemplo desde app.html), acomodar igual */
+  if (location.hash === "#contacto" || location.hash === "#app") {
     const acomodar = () => {
-      const t = document.getElementById("contacto");
+      const t = document.getElementById(location.hash.slice(1));
       if (t) window.scrollTo({ top: destinoAncla(t), behavior: "instant" });
     };
     if (document.readyState === "complete") acomodar(); else window.addEventListener("load", acomodar);
