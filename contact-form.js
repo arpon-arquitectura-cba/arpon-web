@@ -1,7 +1,7 @@
 /* ============================================================
    ARPON — Formulario "Inicia tu proyecto"
-   Envío sin salir del sitio, vía FormSubmit (AJAX) con
-   fallback a WhatsApp si el servicio no responde.
+   Envío sin salir del sitio, a enviar.php (nuestro servidor, desde el 10/12/2026;
+   antes FormSubmit). Si no contesta en 15 s o falla, ofrece mandarla por WhatsApp.
    ============================================================ */
 (function () {
   const form = document.getElementById('contactForm');
@@ -12,7 +12,8 @@
   const success = document.getElementById('cfSuccess');
   const waLink = document.getElementById('cfSuccessWa');
 
-  const ENDPOINT = 'https://formsubmit.co/ajax/arpon.arq@gmail.com';
+  const ENDPOINT = 'enviar.php';
+  const TOPE_MS = 15000;
   const WA_NUMBER = '5493515141291';
 
   function getData() {
@@ -76,29 +77,36 @@
     submitBtn.disabled = true;
     submitBtn.querySelector('span').textContent = 'Enviando…';
 
+    const corte = new AbortController();
+    const reloj = setTimeout(() => corte.abort(), TOPE_MS);
     try {
       const res = await fetch(ENDPOINT, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify({
-          _subject: 'Nueva consulta — Inicia tu proyecto (' + data.tipo + ')',
-          Nombre: data.nombre,
-          Email: data.email,
-          'Teléfono': data.telefono || '—',
-          'Ciudad': data.ubicacion,
-          'Superficie': data.superficie || '—',
-          'Tipo de proyecto': data.tipo,
-          'Mensaje': data.mensaje || '—',
+          nombre: data.nombre,
+          email: data.email,
+          telefono: data.telefono,
+          ubicacion: data.ubicacion,
+          superficie: data.superficie,
+          tipo: data.tipo,
+          mensaje: data.mensaje,
+          _honey: data.trampa,
         }),
+        signal: corte.signal,
       });
-      if (!res.ok) throw new Error('bad status');
+      const r = await res.json().catch(() => ({}));
+      if (!res.ok || !r.ok) throw new Error('envio');
       showSuccess(data);
     } catch (err) {
-      // Fallback: abrir WhatsApp con la consulta pre-cargada
-      note.textContent = 'No pudimos enviar el formulario — te derivamos a WhatsApp con tu consulta cargada.';
-      window.open('https://wa.me/' + WA_NUMBER + '?text=' + waMessage(data), '_blank', 'noopener');
+      // Plan B: la misma consulta, lista para mandar por WhatsApp
+      note.classList.add('is-error');
+      note.innerHTML = 'No pudimos enviar el formulario. <a href="https://wa.me/' + WA_NUMBER + '?text=' + waMessage(data) +
+        '" target="_blank" rel="noopener">Mandala por WhatsApp →</a>';
       submitBtn.disabled = false;
       submitBtn.querySelector('span').textContent = 'Enviar consulta';
+    } finally {
+      clearTimeout(reloj);
     }
   });
 
