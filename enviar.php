@@ -144,4 +144,29 @@ try {
 if (!$ok) {
     responder(502, ['ok' => false, 'error' => 'correo']);
 }
+
+/* Aviso al instante en la app del estudio (notificación al celular, sin IA). Si falla, la consulta igual ya está en el correo. */
+function avisar_a_la_app(array $datos): void {
+    $ruta = dirname(__DIR__, 3) . '/storagedir/arpon-privado/config.php';
+    if (!@is_file($ruta) || !function_exists('curl_init')) return;
+    $c = require $ruta;
+    $secreto = (string)($c['google_secreto'] ?? '');
+    if ($secreto === '') return;
+    $ch = curl_init('https://app.arponarquitectura.com.ar/api/consulta_web.php');
+    curl_setopt_array($ch, [
+        CURLOPT_POST => true,
+        CURLOPT_POSTFIELDS => json_encode(['secreto' => $secreto] + $datos, JSON_UNESCAPED_UNICODE),
+        CURLOPT_HTTPHEADER => ['Content-Type: application/json'],
+        CURLOPT_RETURNTRANSFER => true,
+        CURLOPT_TIMEOUT => 6,
+        CURLOPT_CONNECTTIMEOUT => 3,
+    ]);
+    curl_exec($ch);
+    curl_close($ch);
+}
+try {
+    avisar_a_la_app(['nombre' => $nombre, 'tipo' => $tipo, 'ubicacion' => $ubicacion, 'superficie' => $superficie]);
+} catch (Throwable $err) {
+}
+
 responder(200, ['ok' => true]);
