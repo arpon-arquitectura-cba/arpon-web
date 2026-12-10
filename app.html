@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="app.css?v=13" />
+<link rel="stylesheet" href="app.css?v=15" />
 <link rel="icon" href="favicon.ico" sizes="any" />
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
 <link rel="apple-touch-icon" href="apple-touch-icon.png" />
@@ -21,9 +21,18 @@
 <meta property="og:image" content="https://arponarquitectura.com.ar/og-image.png" />
 </head>
 <body>
-<header class="barra">
-  <a href="index.html" aria-label="ARPON arquitectura — inicio"><img src="assets/logo/arpon-2027-negro.svg" alt="ARPON arquitectura" /></a>
-  <a class="volver" href="index.html">Volver al sitio</a>
+<header class="header">
+  <a class="header__logo-link" href="index.html" aria-label="ARPON arquitectura — inicio">
+    <picture><source media="(max-width: 720px)" srcset="assets/logo/arpon-2027-isotipo-negro.svg" /><img class="header__logo" src="assets/logo/arpon-2027-negro.svg" alt="ARPON arquitectura" /></picture>
+  </a>
+  <nav class="nav">
+    <a href="index.html#proyectos">Proyectos</a>
+    <a href="index.html#estudio">Estudio</a>
+    <a href="app.html" aria-current="page">App</a>
+  </nav>
+  <div class="header__right">
+    <a class="pill" href="index.html#contacto">Inicia tu proyecto</a>
+  </div>
 </header>
 <main>
 <section class="hero">
@@ -32,7 +41,7 @@
     <h1>Tu obra, <em>en tu celular.</em></h1>
     <p>Cada cliente sigue su proyecto desde la app del estudio: el avance, los números y una asistente de inteligencia artificial que lo acompaña en todas las etapas.</p>
   </div>
-  <img class="hero__mano" src="assets/app/mano.webp" width="1213" height="1400" alt="Una mano sostiene un celular con la app de ARPON abierta en una obra de ejemplo" />
+  <img class="hero__mano" src="assets/app/mano.webp?v=15" width="1074" height="1400" alt="Una mano sostiene un celular con la app de ARPON abierta en una obra de ejemplo" />
 </section>
 <section class="paso">
   <div class="tel"><img src="assets/app/obra.webp" width="780" height="1688" loading="lazy" alt="Pantalla de inicio de la app con la obra, su etapa y el total invertido" /></div>
